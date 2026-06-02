@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Big North Company</title>
+<meta name="description" content="The Big North Company builds developer tools. Maker of Moderalist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #16140f;
+    --paper: #f4f1ea;
+    --paper-deep: #ebe7dd;
+    --muted: #6b6557;
+    --line: #d8d2c4;
+    --accent: #2f4f3e;
+    --maxw: 760px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Newsreader', Georgia, serif;
+    font-size: 19px;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .mono {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+
+  /* ---- Header ---- */
+  header {
+    border-bottom: 1px solid var(--line);
+    padding: 28px 0;
+  }
+  header .wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+  .brand {
+    font-weight: 500;
+    font-size: 1.05rem;
+    letter-spacing: -0.01em;
+  }
+  header .mono { color: var(--muted); }
+
+  /* ---- Hero ---- */
+  .hero {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 96px 0;
+  }
+  .hero .mark {
+    color: var(--accent);
+    margin-bottom: 36px;
+    opacity: 0;
+    animation: rise 0.7s 0.05s cubic-bezier(.2,.7,.2,1) forwards;
+  }
+  .hero h1 {
+    font-weight: 400;
+    font-size: clamp(2.4rem, 6vw, 3.9rem);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    margin-bottom: 32px;
+    opacity: 0;
+    animation: rise 0.7s 0.16s cubic-bezier(.2,.7,.2,1) forwards;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--accent);
+  }
+  .hero p {
+    color: var(--muted);
+    max-width: 48ch;
+    font-size: 1.18rem;
+    opacity: 0;
+    animation: rise 0.7s 0.28s cubic-bezier(.2,.7,.2,1) forwards;
+  }
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ---- Products ---- */
+  .products {
+    border-top: 1px solid var(--line);
+    padding: 64px 0;
+  }
+  .products .label {
+    color: var(--muted);
+    margin-bottom: 28px;
+  }
+  .product {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    border: 1px solid var(--line);
+    background: var(--paper-deep);
+    padding: 30px 32px;
+    transition: border-color 0.25s, transform 0.25s;
+  }
+  .product:hover {
+    border-color: var(--accent);
+    transform: translateX(4px);
+  }
+  .product .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 10px;
+  }
+  .product .name {
+    font-size: 1.5rem;
+    letter-spacing: -0.01em;
+  }
+  .product .arrow {
+    color: var(--accent);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 1rem;
+  }
+  .product.is-soon {
+    cursor: default;
+  }
+  .product.is-soon:hover {
+    border-color: var(--line);
+    transform: none;
+  }
+  .product .soon {
+    color: var(--muted);
+    border: 1px solid var(--line);
+    padding: 4px 10px;
+    border-radius: 2px;
+    white-space: nowrap;
+  }
+  .product .desc {
+    color: var(--muted);
+    font-size: 1.05rem;
+    max-width: 52ch;
+  }
+
+  /* ---- Footer ---- */
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 40px 0 56px;
+  }
+  footer .wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+  footer .mono { color: var(--muted); line-height: 2; }
+  footer a {
+    color: var(--muted);
+    text-decoration: none;
+    border-bottom: 1px solid var(--line);
+    transition: color 0.2s, border-color 0.2s;
+  }
+  footer a:hover { color: var(--ink); border-color: var(--ink); }
+  .legal { text-align: right; }
+
+  @media (max-width: 560px) {
+    body { font-size: 17px; }
+    .hero { padding: 64px 0; }
+    footer .wrap { flex-direction: column; align-items: flex-start; }
+    .legal { text-align: left; }
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <span class="brand">The Big North Company</span>
+      <span class="mono">Est. 2026 &middot; UK</span>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="wrap">
+      <div class="mark mono">Developer Tools</div>
+      <h1>I build quiet little tools that <em>make life easier</em>.</h1>
+      <p>The Big North Company is an independent, one-person software studio. I design local-first, open tools that respect your data and run without the cloud.</p>
+    </div>
+  </main>
+
+  <section class="products">
+    <div class="wrap">
+      <div class="label mono">Products</div>
+      <div class="product is-soon">
+        <div class="top">
+          <span class="name">Moderalist</span>
+          <span class="soon mono">Coming soon</span>
+        </div>
+        <div class="desc">A minimalist project management tool &mdash; a glorified checklist, as it were. Local-first, open-source, plain text at its core.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="mono">
+        &copy; 2026 The Big North Company<br>
+        Registered in England &amp; Wales &middot; <a href="https://find-and-update.company-information.service.gov.uk/company/10220839">No. 10220839</a>
+      </div>
+      <div class="mono legal">
+        <a href="mailto:hello@bignorthcompany.com">hello@bignorthcompany.com</a><br>
+        <a href="/privacy">Privacy</a> &middot; <a href="/terms">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
