@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Big North Company</title>
-<meta name="description" content="The Big North Company builds developer tools. Maker of Moderalist.">
+<meta name="description" content="The Big North Company builds developer tools. Maker of Moderalist, a to-do list app.">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
@@ -144,20 +144,6 @@
     font-family: 'IBM Plex Mono', monospace;
     font-size: 1rem;
   }
-  .product.is-soon {
-    cursor: default;
-  }
-  .product.is-soon:hover {
-    border-color: var(--line);
-    transform: none;
-  }
-  .product .soon {
-    color: var(--muted);
-    border: 1px solid var(--line);
-    padding: 4px 10px;
-    border-radius: 2px;
-    white-space: nowrap;
-  }
   .product .desc {
     color: var(--muted);
     font-size: 1.05rem;
@@ -207,20 +193,20 @@
     <div class="wrap">
       <div class="mark mono">Developer Tools</div>
       <h1>I build quiet little tools that <em>make life easier</em>.</h1>
-      <p>The Big North Company is an independent, one-person software studio. I design local-first, open tools that respect your data and run without the cloud.</p>
+      <p>The Big North Company is an independent, one-person software studio. I design local-first tools that respect your data and run without the cloud.</p>
     </div>
   </main>
 
   <section class="products">
     <div class="wrap">
       <div class="label mono">Products</div>
-      <div class="product is-soon">
+      <a class="product" href="https://moderalist.com">
         <div class="top">
           <span class="name">Moderalist</span>
-          <span class="soon mono">Coming soon</span>
+          <span class="arrow">Visit &rarr;</span>
         </div>
-        <div class="desc">A minimalist project management tool &mdash; a glorified checklist, as it were. Local-first, open-source, plain text at its core.</div>
-      </div>
+        <div class="desc">To-do list app. Add tasks and sub-tasks, set due dates and priorities, and see what's due today. Free in your browser, no sign-up.</div>
+      </a>
     </div>
   </section>
 
